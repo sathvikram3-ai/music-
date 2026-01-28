@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MelodyStream | Your Music</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="ri-pulse-line"></i> <span>Melody</span>
+            </div>
+            <nav>
+                <ul>
+                    <li class="active"><i class="ri-home-4-fill"></i> Home</li>
+                    <li><i class="ri-search-line"></i> Search</li>
+                    <li><i class="ri-library-line"></i> Your Library</li>
+                </ul>
+                <div class="playlist-section">
+                    <p>PLAYLISTS</p>
+                    <ul>
+                        <li><i class="ri-add-box-line"></i> Create Playlist</li>
+                        <li><i class="ri-heart-fill"></i> Liked Songs</li>
+                    </ul>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <header>
+                <div class="search-bar">
+                    <i class="ri-search-2-line"></i>
+                    <input type="text" placeholder="Search for artists, songs, or podcasts">
+                </div>
+                <div class="user-profile">
+                    <img src="https://via.placeholder.com/35" alt="User Avatar">
+                    <span>Alex Doe</span>
+                </div>
+            </header>
+
+            <section class="hero">
+                <div class="hero-text">
+                    <h1>Midnight Melodies</h1>
+                    <p>Listen to the latest lo-fi tracks curated just for you.</p>
+                    <button class="play-btn">Play Now</button>
+                </div>
+            </section>
+
+            <section class="music-grid">
+                <h3>Recommended for you</h3>
+                <div class="cards">
+                    <div class="card">
+                        <img src="https://via.placeholder.com/150" alt="Album Art">
+                        <h4>Chill Vibes</h4>
+                        <p>Relaxing beats</p>
+                    </div>
+                    </div>
+            </section>
+        </main>
+
+        <footer class="player-bar">
+            <div class="now-playing">
+                <img src="https://via.placeholder.com/50" alt="Current Song">
+                <div class="song-info">
+                    <h5>Starboy</h5>
+                    <p>The Weeknd</p>
+                </div>
+                <i class="ri-heart-line"></i>
+            </div>
+            
+            <div class="player-controls">
+                <div class="buttons">
+                    <i class="ri-shuffle-line"></i>
+                    <i class="ri-skip-back-fill"></i>
+                    <i class="ri-play-circle-fill play-main"></i>
+                    <i class="ri-skip-forward-fill"></i>
+                    <i class="ri-repeat-line"></i>
+                </div>
+                <div class="progress-container">
+                    <span>1:20</span>
+                    <div class="progress-bar"><div class="progress"></div></div>
+                    <span>3:45</span>
+                </div>
+            </div>
+
+            <div class="volume-controls">
+                <i class="ri-volume-up-line"></i>
+                <div class="volume-bar"></div>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
